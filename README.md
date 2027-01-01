@@ -1,15 +1,220 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24152F,25:704878,55:9B6A9E,80:D98FBA,100:E9A8C8&height=230&section=header&text=MARIAM%20ABDULLAH&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INFORMATION%20TECHNOLOGY%20STUDENT&descSize=17&descColor=FFFFFF&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:32104F,35:702B91,70:C05AB8,100:F19BCB&height=230&section=header&text=MARIAM%20ABDULLAH%20SALAH&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=INFORMATION%20TECHNOLOGY%20STUDENT%20%7C%20FUTURE%20ENGINEER&descAlignY=58&descSize=13" width="100%" />
 
-# مريم عبدالله صلاح
+# 💜 Hello, I'm Mariam!
 
-### طالبة تقنية معلومات | مطوّرة برمجيات مستقبلية
+### `Information Technology Student` | `Developer` | `Creative Thinker`
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=21&duration=2500&pause=800&color=D98FBA&center=true&vCenter=true&width=750&lines=مرحباً+بكم+في+مساحتي+الرقمية;شغف+بالتقنية+والابتكار;أتعلم+%E2%80%A2+أطور+%E2%80%A2+أبدع;رحلة+مستمرة+نحو+التميز+التقني" />
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=600&size=20&duration=3000&pause=1000&color=D98BCE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Technology+%26+Innovation;Learning+%7C+Building+%7C+Creating;Turning+Ideas+Into+Real+Projects" />
+</p>
 
-<img src="https://img.shields.io/badge/UNIVERSITY-AL--JAZEERA-704878?style=for-the-badge&labelColor=24152F"/>
-<img src="https://img.shields.io/badge/FIELD-INFORMATION%20TECHNOLOGY-D98FBA?style=for-the-badge&labelColor=704878"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <img src="https://img.shields.io/badge/GitHub-32104F?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/Information_Technology-BB70CE?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<img src="https://img.shields.io/badge/Yemen-F19BCB?style=for-the-badge&logoColor=white"/>
+
+</div>
+
+---
+
+## 🌷 ABOUT ME
+
+Hello! I'm **Mariam Abdullah Salah**, an Information Technology student at **Al-Jazeera University**, College of Engineering.
+
+I'm passionate about technology, software development, artificial intelligence, and creative problem-solving.
+
+I enjoy transforming ideas into practical digital solutions, exploring new technologies, and building projects that combine functionality with beautiful user experiences.
+
+- 🎓 Information Technology Student – Level 2.
+- 💻 Interested in Software Development.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 🌐 Interested in Web Development.
+- 🎨 Passionate about UI/UX Design.
+- 🚀 Always learning and improving my technical skills.
+- 💡 Believe that every great project starts with an idea.
+
+> "Dream big, work hard, build smart, and never stop learning."
+
+---
+
+## 🎓 ACADEMIC JOURNEY
+
+| Information | Details |
+|---|---|
+| Full Name | Mariam Abdullah Salah |
+| Academic Field | Information Technology |
+| University | Al-Jazeera University |
+| College | College of Engineering |
+| Academic Level | Level 2 |
+| Country | Yemen |
+| Career Interest | Software & Technology Development |
+
+---
+
+## 💻 TECHNICAL SKILLS
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### Web Development
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+</p>
+
+### Frameworks & Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-8E44AD?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-CC70B9?style=for-the-badge&logo=sqlite&logoColor=white"/>
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Roboflow-6700E6?style=for-the-badge&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 01. AINI – Intelligent Visual Assistant
+
+An AI-powered visual assistant designed to help users understand their surroundings through camera and image analysis.
+
+- Real-time object detection.
+- Yemeni currency recognition.
+- Indoor object detection.
+- Image upload and camera support.
+- Arabic voice feedback.
+
+**Technologies:** Python, Flask, YOLO, Machine Learning.
+
+### 02. Mawidi – Appointment Management System
+
+A beauty salon appointment management application designed to simplify booking and salon services.
+
+- Client and salon accounts.
+- Appointment management.
+- Salon services and booking.
+- Modern user interface.
+
+**Technologies:** Flutter, Dart.
+
+### 03. COLOR_STUDIO_PRO
+
+A creative digital studio focused on interactive visual design and creative experiences.
+
+- Color exploration.
+- Creative design tools.
+- Interactive user experience.
+- Modern visual interface.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+### 04. Maraseem – Event Booking Platform
+
+A digital platform concept that connects customers with event service providers.
+
+- Wedding and event venues.
+- Photography services.
+- Event planning.
+- Flowers, gifts and hospitality.
+- Budget-based service discovery.
+
+**Focus:** E-Business & Digital Platforms.
+
+---
+
+## 🧠 AREAS OF INTEREST
+
+<p>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8B45A8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Machine_Learning-C15CB5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Vision-9D65D0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web_Development-EA8BC7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mobile_Applications-BB70CE?style=flat-square"/>
+<img src="https://img.shields.io/badge/UI%2FUX_Design-F19BCB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Database_Management-7842A1?style=flat-square"/>
+</p>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&title_color=F19BCB&icon_color=D98BCE&text_color=EADCF5&bg_color=32104F" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&title_color=F19BCB&text_color=EADCF5&bg_color=32104F" width="49%"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&hide_border=true&background=32104F&ring=F19BCB&fire=D98BCE&currStreakLabel=F19BCB" width="75%"/>
+
+</div>
+
+---
+
+## 🏆 GITHUB CONTRIBUTIONS
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
+
+</div>
+
+---
+
+## 🌱 CURRENT GOALS
+
+- Improve my programming and problem-solving skills.
+- Develop professional software applications.
+- Explore advanced AI and Machine Learning.
+- Build more real-world projects.
+- Improve my UI/UX design skills.
+- Contribute to open-source projects.
+- Grow as a software developer and future engineer.
+
+---
+
+## 💗 BEYOND THE CODE
+
+I believe technology is more than writing code.
+
+It's about creativity, innovation, solving problems, and creating experiences that make a difference.
+
+I'm always excited to learn something new, collaborate with others, and turn creative ideas into reality.
+
+---
+
+## 📬 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-32104F?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- Add your LinkedIn and email links here when available -->
 
 </div>
 
@@ -17,328 +222,10 @@
 
 <div align="center">
 
-## ✦ أهلاً بكم في عالمي التقني ✦
+### 💜 Thank You for Visiting My Profile!
 
-*حيث يلتقي الإبداع بالتكنولوجيا، وتتحول الأفكار إلى واقع.*
+**Keep Learning • Keep Creating • Keep Growing**
 
-</div>
-
-## 01 | نبذة تعريفية عني
-
-مرحباً! أنا **مريم عبدالله صلاح**، طالبة تقنية معلومات في **جامعة الجزيرة – كلية الهندسة**.
-
-أهتم بعالم التكنولوجيا وتطوير البرمجيات، وأسعى إلى اكتساب المعرفة والمهارات التي تساعدني على تحويل الأفكار إلى حلول رقمية عملية ومبتكرة.
-
-أحب استكشاف التقنيات الحديثة، وتجربة لغات البرمجة المختلفة، والعمل على التطبيقات والمشاريع التي تجمع بين التفكير المنطقي والإبداع التقني.
-
-أؤمن بأن التعلم المستمر والتطبيق العملي هما أساس التطور في المجال التقني.
-
-### بعض المعلومات عني
-
-- طالبة تقنية معلومات في جامعة الجزيرة.
-- مهتمة بتطوير البرمجيات والتطبيقات.
-- أستكشف مجالات الذكاء الاصطناعي وتعلم الآلة.
-- مهتمة بتطوير مواقع الويب والتطبيقات التفاعلية.
-- أتعلم تصميم قواعد البيانات وإدارتها.
-- أهتم بتصميم واجهات المستخدم وتجربة الاستخدام.
-- أسعى إلى تطوير مهاراتي من خلال المشاريع والتطبيق العملي.
-
----
-
-## 02 | رحلتي الأكاديمية
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=80&text=رحلة%20التعلم%20والتطوير&fontSize=25&fontColor=FFFFFF" width="100%"/>
-
-</div>
-
-رحلتي في تخصص تقنية المعلومات تمنحني فرصة لاستكشاف مجالات متعددة في عالم الحوسبة، وفهم كيفية بناء الأنظمة والبرمجيات، وربط المفاهيم النظرية بالتطبيقات العملية.
-
-| المجال الأكاديمي | ما أتعلمه وأستكشفه |
-|:---|:---|
-| أساسيات البرمجة | المنطق البرمجي والخوارزميات وحل المشكلات |
-| هندسة البرمجيات | تحليل وتصميم وتطوير الأنظمة |
-| قواعد البيانات | تصميم قواعد البيانات وإدارتها |
-| تطوير الويب | بناء المواقع والواجهات التفاعلية |
-| تطوير تطبيقات الهاتف | Flutter و Dart |
-| الذكاء الاصطناعي | تعلم الآلة واكتشاف الأجسام |
-| الحوسبة السحابية | نماذج وخدمات الحوسبة السحابية |
-| الوسائط المتعددة | معالجة الصور والصوت والفيديو |
-| مناهج البحث | البحث العلمي والتوثيق الأكاديمي |
-
----
-
-## 03 | عالم التقنيات والبرمجة
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=80&text=MY%20TECHNOLOGY%20UNIVERSE&fontSize=24&fontColor=FFFFFF" width="100%"/>
-
-</div>
-
-### لغات البرمجة
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cs,dart,js&theme=dark"/>
-
-</div>
-
-| اللغة | مجال الاستخدام |
-|:---|:---|
-| Python | البرمجة والذكاء الاصطناعي |
-| C# | البرمجة كائنية التوجه وتطبيقات سطح المكتب |
-| Dart | تطوير تطبيقات الهاتف |
-| JavaScript | برمجة الويب والتفاعل مع المستخدم |
-
-### تطوير مواقع الويب
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-
-</div>
-
-- HTML: بناء هيكل صفحات الويب.
-- CSS: تنسيق الصفحات وتصميم الواجهات.
-- JavaScript: إضافة التفاعل والوظائف الديناميكية.
-
-### تطوير تطبيقات الهاتف
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark"/>
-
-</div>
-
-- Flutter: تطوير تطبيقات متعددة المنصات.
-- Dart: كتابة منطق التطبيق وبناء الواجهات.
-- تصميم الشاشات والتنقل بين الصفحات.
-- بناء النماذج والتفاعلات داخل التطبيقات.
-
-### الذكاء الاصطناعي وتعلم الآلة
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark"/>
-
-</div>
-
-- استكشاف تطبيقات الذكاء الاصطناعي.
-- التعرف على مفاهيم تعلم الآلة.
-- اكتشاف الأجسام باستخدام نماذج YOLO.
-- تجهيز مجموعات البيانات وتدريب النماذج.
-- تحليل الصور والرؤية الحاسوبية.
-
-### قواعد البيانات
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
-
-</div>
-
-- أساسيات SQL.
-- تصميم قواعد البيانات.
-- تنظيم البيانات وإدارتها.
-- تنفيذ عمليات الإضافة والتعديل والحذف والاستعلام.
-- التعامل مع SQL Server.
-
----
-
-## 04 | أدوات العمل والتطوير
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,windows&theme=dark"/>
-
-</div>
-
-| الأداة | الاستخدام |
-|:---|:---|
-| Git | إدارة إصدارات الأكواد |
-| GitHub | استضافة المشاريع وإدارة المستودعات |
-| Visual Studio Code | كتابة وتطوير الأكواد |
-| Visual Studio | تطوير التطبيقات والبرمجيات |
-| Android Studio | تطوير تطبيقات Android وFlutter |
-| SQL Server Management Studio | إدارة قواعد البيانات |
-| Roboflow | تجهيز بيانات الرؤية الحاسوبية |
-| PowerShell | تنفيذ الأوامر وإدارة بيئة العمل |
-
----
-
-## 05 | مجالات اهتمامي التقنية
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-704878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-86558F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/COMPUTER%20VISION-9B6A9E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-BB78A6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MOBILE%20DEVELOPMENT-D98FBA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DATABASE%20SYSTEMS-E9A8C8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/UI%20%2F%20UX%20DESIGN-704878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CLOUD%20COMPUTING-86558F?style=for-the-badge"/>
-
-</div>
-
-### الذكاء الاصطناعي
-
-استكشاف كيفية بناء الأنظمة الذكية وتحليل البيانات والتعرف على الأنماط وتطبيقات الرؤية الحاسوبية.
-
-### هندسة البرمجيات
-
-فهم مراحل تحليل الأنظمة وتصميمها وبرمجتها واختبارها وتحسينها.
-
-### تطوير التطبيقات
-
-بناء تطبيقات عملية تجمع بين الوظائف البرمجية والواجهات المنظمة وسهولة الاستخدام.
-
-### الرؤية الحاسوبية
-
-التعرف على كيفية تحليل الصور واكتشاف الأجسام باستخدام نماذج تعلم الآلة.
-
-### قواعد البيانات
-
-فهم كيفية تنظيم المعلومات وتخزينها واسترجاعها وإدارتها بكفاءة.
-
-### التصميم التقني
-
-الجمع بين المهارات البرمجية والتصميم الإبداعي لتقديم تجارب رقمية أفضل.
-
----
-
-## 06 | ماذا أتعلم وأطور؟
-
-أؤمن بأن المشاريع العملية من أهم الوسائل التي تساعد على تطوير المهارات البرمجية.
-
-أهتم باستكشاف وتطوير أنواع مختلفة من التطبيقات:
-
-| نوع المشاريع | المفاهيم المستخدمة |
-|:---|:---|
-| تطبيقات الذكاء الاصطناعي | تحليل الصور واكتشاف الأجسام |
-| تطبيقات الهاتف | Flutter والواجهات والتنقل |
-| تطبيقات الويب | التصميم التفاعلي وJavaScript |
-| تطبيقات قواعد البيانات | SQL وإدارة المعلومات |
-| تطبيقات سطح المكتب | C# وربط قواعد البيانات |
-| تطبيقات الوسائط المتعددة | الصور والصوت والفيديو والتفاعل |
-
-### منهجيتي في تطوير المشاريع
-
-1. فهم المشكلة وتحديد الهدف.
-2. تحليل المتطلبات والاحتياجات.
-3. تخطيط هيكل التطبيق.
-4. اختيار التقنيات المناسبة.
-5. تنفيذ الوظائف البرمجية.
-6. اختبار التطبيق ومعالجة الأخطاء.
-7. تحسين التصميم وتجربة المستخدم.
-
----
-
-## 07 | خطتي للتعلم والتطوير
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=75&text=CONTINUOUS%20LEARNING&fontSize=24&fontColor=FFFFFF" width="100%"/>
-
-</div>
-
-| المجال | هدفي |
-|:---|:---|
-| Python | كتابة أكواد أكثر تنظيماً واحترافية |
-| تعلم الآلة | فهم النماذج وآليات التدريب |
-| Flutter | تطوير تطبيقات هاتف متكاملة |
-| تطوير الويب | بناء مواقع تفاعلية ومتجاوبة |
-| SQL | تحسين تصميم قواعد البيانات والاستعلامات |
-| هندسة البرمجيات | كتابة تطبيقات منظمة وقابلة للصيانة |
-| Git & GitHub | إدارة المشاريع والإصدارات |
-| UI/UX | تحسين تجربة المستخدم والتصميم |
-
----
-
-## 08 | مهاراتي التقنية
-
-| المهارة | مجال التركيز |
-|:---|:---|
-| التفكير البرمجي | الخوارزميات وحل المشكلات |
-| تطوير الواجهات | بناء الصفحات وتنسيقها |
-| تطوير التطبيقات | إنشاء تطبيقات عملية |
-| قواعد البيانات | تنظيم المعلومات والاستعلامات |
-| الذكاء الاصطناعي | استكشاف النماذج والرؤية الحاسوبية |
-| تصميم الواجهات | تنظيم العناصر وتجربة المستخدم |
-| معالجة الأخطاء | اكتشاف المشكلات البرمجية وحلها |
-| البحث والتعلم | التوثيق والتحليل واكتساب المعرفة |
-
----
-
-## 09 | إحصائياتي على GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mary11332005&show_icons=true&hide_border=true&bg_color=24152F&title_color=E9A8C8&icon_color=D98FBA&text_color=FFFFFF" width="95%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mary11332005&layout=compact&hide_border=true&bg_color=24152F&title_color=E9A8C8&text_color=FFFFFF" width="80%"/>
-
-<img src="https://streak-stats.demolab.com?user=mary11332005&hide_border=true&background=24152F&ring=D98FBA&fire=E9A8C8&currStreakLabel=E9A8C8&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="95%"/>
-
-</div>
-
----
-
-## 10 | رحلة المساهمات البرمجية
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mary11332005/mary11332005/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-## 11 | ما وراء كتابة الأكواد
-
-التقنية ليست مجرد كتابة أكواد برمجية، بل هي أيضاً فهم احتياجات المستخدمين، وتحليل المشكلات، والتفكير الإبداعي، والوصول إلى حلول فعالة.
-
-أهتم بتطوير مجموعة من الجوانب التي أراها أساسية في رحلتي:
-
-- **الإبداع:** التفكير في حلول مختلفة وغير تقليدية.
-- **حب الاستكشاف:** تجربة التقنيات والأفكار الجديدة.
-- **الاستمرارية:** تطوير المهارات بالممارسة والتدريب.
-- **حل المشكلات:** تقسيم التحديات إلى خطوات قابلة للتنفيذ.
-- **التنظيم:** كتابة أكواد واضحة وتخطيط المشاريع.
-- **التطور:** التعلم من الأخطاء والاستفادة من الملاحظات.
-
----
-
-## 12 | رؤيتي وطموحي
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=22&duration=2800&pause=900&color=E9A8C8&center=true&vCenter=true&width=750&lines=اصنع+شيئاً+له+قيمة;حول+أفكارك+إلى+حلول;تعلم+كل+يوم+شيئاً+جديداً;استمر+في+التطور+والإبداع" />
-
-### أفكر بإبداع
-
-### أطور بذكاء
-
-### أصنع أثراً
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:24152F,50:704878,100:D98FBA&height=3&section=footer" width="100%"/>
-
-## شكراً لزيارتكم ملفي الشخصي
-
-*كل مهارة جديدة فرصة، وكل مشروع تجربة جديدة، وكل خطوة تقربني من هدفي.*
-
-### أكتشف • أتعلم • أبدع • أتطور
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24152F,25:704878,55:9B6A9E,80:D98FBA,100:E9A8C8&height=130&section=footer" width="100%"/>
-
-**صُنع بكل حب بواسطة مريم عبدالله صلاح**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F19BCB,40:C05AB8,75:702B91,100:32104F&height=130&section=footer" width="100%"/>
 
 </div>
