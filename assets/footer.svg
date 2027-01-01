@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#180D24"/>
+<stop offset=".5" stop-color="#54204F"/>
+<stop offset="1" stop-color="#24112F"/>
+</linearGradient>
+<linearGradient id="line">
+<stop stop-color="#A66CCB"/>
+<stop offset=".5" stop-color="#F18AB9"/>
+<stop offset="1" stop-color="#A66CCB"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="220" rx="20" fill="url(#bg)" stroke="#A94C91"/>
+<path d="M0 25 Q300 90 600 25 T1200 25" stroke="url(#line)" stroke-width="2" fill="none"/>
+<path d="M0 195 Q300 130 600 195 T1200 195" stroke="url(#line)" stroke-width="2" fill="none"/>
+<g text-anchor="middle" font-family="Arial">
+<text x="600" y="85" font-size="16" letter-spacing="6" fill="#F18AB9">THANK YOU FOR VISITING</text>
+<text x="600" y="130" font-size="34" font-weight="bold" fill="#FFFFFF">Keep Creating Your Own Future.</text>
+<text x="600" y="165" font-size="14" letter-spacing="4" fill="#E8C9DD">MARIAM ABDULLAH SALAH • 2027</text>
+</g>
+<g fill="#F18AB9">
+<circle cx="150" cy="110" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1050" cy="110" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
