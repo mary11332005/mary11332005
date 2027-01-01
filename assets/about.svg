@@ -1,0 +1,28 @@
+
+<svg width="1000" height="300" viewBox="0 0 1000 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1000" y2="300">
+<stop stop-color="#24112F"/>
+<stop offset="1" stop-color="#51204D"/>
+</linearGradient>
+<linearGradient id="accent">
+<stop stop-color="#F18AB9"/>
+<stop offset="1" stop-color="#A66CCB"/>
+</linearGradient>
+</defs>
+<rect x="2" y="2" width="996" height="296" rx="22" fill="url(#bg)" stroke="#A94C91" stroke-width="2"/>
+<rect x="25" y="25" width="5" height="250" rx="2.5" fill="url(#accent)"/>
+<text x="55" y="65" font-family="Arial" font-size="17" letter-spacing="5" fill="#F18AB9">GET TO KNOW ME</text>
+<text x="55" y="120" font-family="Arial" font-size="35" font-weight="bold" fill="#FFFFFF">Hello, I'm Mariam!</text>
+<text x="55" y="160" font-family="Arial" font-size="18" fill="#E8C9DD">Information Technology Student</text>
+<text x="55" y="205" font-family="Arial" font-size="15" fill="#D9BBD5">Passionate about technology, creative ideas,</text>
+<text x="55" y="232" font-family="Arial" font-size="15" fill="#D9BBD5">software development and intelligent solutions.</text>
+<g transform="translate(790 145)">
+<circle r="75" stroke="#C13B82" stroke-width="2" stroke-dasharray="6 8">
+<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+</circle>
+<circle r="55" stroke="#F18AB9" stroke-width="1.5"/>
+<text x="0" y="12" font-family="Arial" font-size="38" font-weight="bold" text-anchor="middle" fill="#F18AB9">M</text>
+<circle cx="0" cy="-75" r="5" fill="#F18AB9"/>
+</g>
+</svg>
