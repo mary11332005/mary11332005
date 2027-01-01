@@ -1,0 +1,23 @@
+MARIAM — PERSONAL PORTFOLIO
+============================
+
+LOCAL PREVIEW
+1. Extract the ZIP file.
+2. Open index.html in Chrome.
+
+PUBLISH WITH GITHUB PAGES
+1. Open your repository: https://github.com/mary11332005/mary11332005
+2. Upload index.html and the complete assets folder to the repository root.
+3. Commit the changes to the main branch.
+4. Open Settings > Pages.
+5. Under Build and deployment choose "Deploy from a branch".
+6. Choose Branch: main and Folder: /(root), then Save.
+7. Wait for the deployment, then visit:
+   https://mary11332005.github.io/mary11332005/
+
+NOTES
+- This is a standalone animated website, not a GitHub README theme.
+- It does not list or name any of your projects.
+- Update the text or links in index.html if you want to add public contact details.
+- Your GitHub username is already set to mary11332005.
+- Google Fonts are loaded online; the rest of the page styling and animations are local.
