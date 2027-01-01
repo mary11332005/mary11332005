@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%" role="img" aria-label="Mariam Abdullah Salah Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A146D" />
+      <stop offset="52%" stop-color="#8E248C" />
+      <stop offset="100%" stop-color="#E83E8C" />
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF77C8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#4A146D" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="360" rx="22" fill="url(#bgGrad)" />
+  <circle cx="220" cy="340" r="240" fill="#6A1B9A" opacity="0.28" />
+  <circle cx="1090" cy="310" r="220" fill="#FF5CA8" opacity="0.25" />
+
+  
+  <circle cx="122" cy="112" r="40" fill="rgba(255,255,255,0.14)" stroke="#F6B4E0" stroke-width="2.5" />
+  <text x="122" y="126" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">M</text>
+
+  
+  <text x="82" y="206" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="0.5">Mariam Abdullah Salah</text>
+  <text x="84" y="244" fill="#FCE4F4" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2.2">IT STUDENT &amp; UI/UX DEVELOPER</text>
+  <text x="84" y="294" fill="#F8D2EC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="500">AI &amp; ML  •  Flutter  •  Computer Vision  •  Web &amp; UX</text>
+
+  
+  <g transform="translate(945, 180)">
+    <circle cx="0" cy="0" r="142" fill="url(#glowCenter)" />
+    <ellipse cx="0" cy="0" rx="135" ry="62" transform="rotate(-24)" fill="none" stroke="#F8BBD0" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="7 7" />
+    <ellipse cx="0" cy="0" rx="135" ry="62" transform="rotate(24)" fill="none" stroke="#F8BBD0" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="7 7" />
+
+    
+    <circle cx="0" cy="0" r="46" fill="#5A187A" stroke="#FF8FD4" stroke-width="3" filter="url(#softGlow)" />
+    <text x="0" y="11" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">IT</text>
+
+    
+    <rect x="-152" y="-116" width="96" height="38" rx="19" fill="#5A187A" fill-opacity="0.88" stroke="#F48FB1" stroke-width="1.8" />
+    <text x="-104" y="-91" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Flutter</text>
+
+    <rect x="64" y="-116" width="96" height="38" rx="19" fill="#5A187A" fill-opacity="0.88" stroke="#F48FB1" stroke-width="1.8" />
+    <text x="112" y="-91" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">AI / ML</text>
+
+    <rect x="-152" y="78" width="96" height="38" rx="19" fill="#5A187A" fill-opacity="0.88" stroke="#F48FB1" stroke-width="1.8" />
+    <text x="-104" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">UI / UX</text>
+
+    <rect x="64" y="78" width="96" height="38" rx="19" fill="#5A187A" fill-opacity="0.88" stroke="#F48FB1" stroke-width="1.8" />
+    <text x="112" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Vision</text>
+  </g>
+</svg>
