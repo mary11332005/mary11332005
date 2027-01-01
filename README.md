@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main/banner.svg" width="100%" alt="Mariam Abdullah Salah Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:32104F,35:702B91,70:C05AB8,100:F19BCB&height=230&section=header&text=MARIAM%20ABDULLAH%20SALAH&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=IT%20STUDENT%20%7C%20UI%2FUX%20%26%20AI%20EXPLORER&descAlignY=58&descSize=13" width="100%" />
 </div>
 
 <p align="center">
@@ -10,24 +10,28 @@
 
 <h2 align="center">Hi there, I'm Mariam Abdullah Salah 💜✨</h2>
 
-> 🎓 Information Technology Student at **Al-Jazeera University (College of Engineering)** — Level 3. Passionate about **UI/UX Design**, **Flutter & Web Development**, **Machine Learning**, **Computer Vision**, and turning practical ideas into clean digital products.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=600&size=20&duration=3000&pause=1000&color=D98BCE&center=true&vCenter=true&width=680&lines=IT+Student+%7C+Al-Jazeera+University;AI+%26+Machine+Learning+Explorer;Flutter+%2C+Web+%26+UI%2FUX+Design;Turning+Ideas+Into+Real+Projects" />
+</p>
+
+> 🎓 Information Technology Student at **Al-Jazeera University (College of Engineering)** – Level 3. Passionate about **UI/UX Design**, **Software & Mobile Development**, **AI & Computer Vision**, and turning ideas into clean, practical experiences.
 
 ---
 
 ### 🌷 My Tech & Academic Orbit
 
-| Category | Technologies & Tools |
+| Orbit Layer | Focus & Tools |
 | :--- | :--- |
-| **Languages** | `Python` `C#` `C++` `Dart` `JavaScript` `PHP` `SQL` |
-| **Frameworks & AI** | `Flutter` `Flask` `YOLO` `Scikit-Learn` `Pandas` `NumPy` |
-| **Design & IDEs** | `Adobe XD` `VS Code` `Visual Studio` `Android Studio` `Roboflow` `Git` |
+| **Core Languages** | `Python` `C#` `C++` `Dart` `JavaScript` `PHP` `SQL` |
+| **AI & Frameworks** | `Flutter` `Flask` `YOLO` `Scikit-Learn` `Pandas` `NumPy` |
+| **Design & Dev Tools** | `Adobe XD` `VS Code` `Visual Studio` `Android Studio` `Roboflow` `Git` |
 
 ---
 
 ### 🚀 Featured Projects
 
-* **AINI – Intelligent Visual Assistant** — Camera & image analysis assistant with object detection, Yemeni currency recognition, and Arabic voice feedback (`Python`, `Flask`, `YOLO`, `ML`).
-* **Mawidi – Appointment Management System** — Booking and salon service scheduling app (`Flutter`, `Dart`).
+* **AINI – Intelligent Visual Assistant** — AI visual assistant with object detection, Yemeni currency recognition, and Arabic voice feedback (`Python`, `Flask`, `YOLO`, `ML`).
+* **Mawidi – Appointment Management System** — Booking and salon service management app (`Flutter`, `Dart`).
 * **COLOR_STUDIO_PRO** — Interactive color exploration and visual studio (`HTML`, `CSS`, `JavaScript`).
 * **Maraseem – Event Booking Platform** — E-business concept connecting venues, photography, planning, and hospitality providers.
 
@@ -42,9 +46,10 @@
 
 ---
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/YOUR_GITHUB_USERNAME">
     <img src="https://img.shields.io/badge/GitHub-4A146D?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Yemen-E83E8C?style=for-the-badge&logo=google-earth&logoColor=white" />
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F19BCB,40:C05AB8,75:702B91,100:32104F&height=120&section=footer" width="100%" />
+</div>
