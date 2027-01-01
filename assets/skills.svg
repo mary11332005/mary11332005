@@ -1,0 +1,30 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<defs>
+<linearGradient id="bg" x2="1" y2="1">
+<stop stop-color="#180D24"/>
+<stop offset="1" stop-color="#51204D"/>
+</linearGradient>
+<linearGradient id="pink">
+<stop stop-color="#F18AB9"/>
+<stop offset="1" stop-color="#A66CCB"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="180" rx="20" fill="url(#bg)" stroke="#A94C91"/>
+<g fill="none" stroke="url(#pink)" stroke-width="2">
+<path d="M95 50L45 90L95 130M145 50L195 90L145 130M125 42L110 138"/>
+<circle cx="120" cy="90" r="65" stroke-dasharray="4 9">
+<animateTransform attributeName="transform" type="rotate" from="0 120 90" to="360 120 90" dur="20s" repeatCount="indefinite"/>
+</circle>
+</g>
+<text x="245" y="70" font-family="Arial" font-size="17" letter-spacing="6" fill="#F18AB9">MY TECHNICAL WORLD</text>
+<text x="245" y="120" font-family="Arial" font-size="43" font-weight="bold" fill="#FFFFFF">SKILLS &amp; TECHNOLOGIES</text>
+<path d="M245 142H700" stroke="#C13B82" stroke-width="2" stroke-dasharray="7 7">
+<animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3s" repeatCount="indefinite"/>
+</path>
+<g fill="#F18AB9">
+<circle cx="850" cy="55" r="4"/>
+<circle cx="900" cy="90" r="4"/>
+<circle cx="850" cy="125" r="4"/>
+</g>
+</svg>
