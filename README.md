@@ -1,16 +1,15 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24152F,25:704878,55:9B6A9E,80:D98FBA,100:E9A8C8&height=230&section=header&text=MARIAM%20ABDULLAH&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INFORMATION%20TECHNOLOGY%20%7C%20CREATIVE%20DEVELOPER&descSize=16&descColor=FFFFFF&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:170D20,35:35183E,70:743C70,100:C45A9A&height=220&section=header&text=MARIAM&fontSize=75&fontColor=FFF0FA&animation=fadeIn&fontAlignY=42&desc=INFORMATION%20TECHNOLOGY%20STUDENT%20%7C%20FUTURE%20DEVELOPER&descSize=14&descAlignY=65&descColor=F5B5D9" width="100%" />
 
-# Eng. Mariam Abdullah Salah
+# مَرْيَم عَبْدُالله صَلاح
 
-### INFORMATION TECHNOLOGY STUDENT | FUTURE SOFTWARE DEVELOPER
+### طالبة تقنية معلومات | مطوّرة مستقبلية
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=22&duration=2500&pause=800&color=D98FBA&center=true&vCenter=true&width=750&lines=Welcome+to+my+Digital+Space;Technology+Enthusiast;Creative+Thinker+%26+Problem+Solver;Exploring+AI+%26+Software+Development;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating" />
+**أتعلم، أستكشف، وأحوّل الأفكار إلى حلول رقمية.**
 
-<img src="https://img.shields.io/badge/UNIVERSITY-AL--JAZEERA-704878?style=for-the-badge&labelColor=24152F"/>
-<img src="https://img.shields.io/badge/FIELD-INFORMATION%20TECHNOLOGY-D98FBA?style=for-the-badge&labelColor=704878"/>
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20AI-9B6A9E?style=for-the-badge&labelColor=24152F"/>
+[![GitHub](https://img.shields.io/badge/GitHub-170D20?style=for-the-badge&logo=github&logoColor=F08BC5)](https://github.com/mary11332005)
+[![Profile](https://img.shields.io/badge/My_Profile-49204D?style=for-the-badge&logo=github&logoColor=F5B5D9)](https://github.com/mary11332005)
 
 </div>
 
@@ -18,314 +17,228 @@
 
 <div align="center">
 
-## ✦ WELCOME TO MY WORLD ✦
-
-*Where creativity meets technology.*
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=3000&pause=1000&color=E98BC4&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Learning+%7C+Building+%7C+Creating;Turning+ideas+into+digital+experiences" />
 
 </div>
 
-## 01 | ABOUT ME
+## ✦ من أنا؟
 
-Hello! I'm **Mariam Abdullah Salah**, an Information Technology student at **Al-Jazeera University**.
+أنا مريم عبدالله صلاح، طالبة تقنية معلومات في كلية الهندسة بجامعة الجزيرة.
 
-I am passionate about technology and its ability to transform ideas into meaningful digital solutions. My interests include software engineering, artificial intelligence, application development, databases, and modern web technologies.
+أؤمن أن التقنية ليست مجرد كتابة أكواد، بل وسيلة لصناعة حلول تساعد الناس وتحوّل الأفكار إلى تجارب رقمية مفيدة.
 
-I enjoy learning by building, experimenting with different technologies, solving programming challenges, and exploring how software systems work behind the scenes.
+أهتم بالتعلم المستمر، وتجربة التقنيات الجديدة، وبناء المشاريع التي تجمع بين الجانب البرمجي والإبداعي.
 
-My goal is to develop strong technical skills, create useful applications, and continuously grow as a developer.
+أسعى إلى تطوير نفسي في مجالات البرمجة، والذكاء الاصطناعي، وتطوير التطبيقات، وتصميم الحلول التقنية.
 
-### A little more about me
-
-- 🎓 Studying Information Technology at Al-Jazeera University.
-- 💻 Interested in software engineering and application development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌐 Interested in web technologies and interactive experiences.
-- 📱 Learning mobile application development.
-- 🗄️ Exploring database design and management.
-- 🎨 Interested in UI/UX and creative digital design.
-- 🌱 Believe in continuous learning and practical experience.
+> **My philosophy:** Think creatively, learn continuously, and build with purpose.
 
 ---
 
-## 02 | MY ACADEMIC JOURNEY
+## ✦ رحلتي الأكاديمية
+
+<img src="https://img.shields.io/badge/UNIVERSITY-Al--Jazeera%20University-49204D?style=flat-square&logo=bookstack&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/COLLEGE-Engineering-743C70?style=flat-square&logo=academia&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/MAJOR-Information%20Technology-9C4D88?style=flat-square&logo=googleclassroom&logoColor=FFFFFF" />
+
+| المجال | التفاصيل |
+|---|---|
+| الجامعة | جامعة الجزيرة |
+| الكلية | كلية الهندسة |
+| التخصص | تقنية المعلومات |
+| الاهتمام الأكاديمي | البرمجة والتقنيات الحديثة |
+| التوجه المستقبلي | تطوير البرمجيات والحلول الذكية |
+
+رحلتي الجامعية تمنحني فرصة للجمع بين المعرفة النظرية والتطبيق العملي، وأحرص على تحويل ما أتعلمه إلى مشاريع وتجارب حقيقية.
+
+---
+
+## ✦ المهارات التقنية
+
+### لغات البرمجة وتطوير الويب
+
+<p>
+<img src="https://img.shields.io/badge/Python-170D20?style=for-the-badge&logo=python&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/C%23-281333?style=for-the-badge&logo=csharp&logoColor=E7A2D0" />
+<img src="https://img.shields.io/badge/Dart-49204D?style=for-the-badge&logo=dart&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/JavaScript-743C70?style=for-the-badge&logo=javascript&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/HTML5-281333?style=for-the-badge&logo=html5&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/CSS3-49204D?style=for-the-badge&logo=css3&logoColor=FFFFFF" />
+</p>
+
+### تطوير التطبيقات والذكاء الاصطناعي
+
+<p>
+<img src="https://img.shields.io/badge/Flutter-170D20?style=for-the-badge&logo=flutter&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/YOLO-281333?style=for-the-badge&logo=yolo&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Machine%20Learning-49204D?style=for-the-badge&logo=tensorflow&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Computer%20Vision-743C70?style=for-the-badge&logo=opencv&logoColor=FFFFFF" />
+</p>
+
+### قواعد البيانات والأدوات
+
+<p>
+<img src="https://img.shields.io/badge/SQL%20Server-170D20?style=for-the-badge&logo=microsoftsqlserver&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/Git-281333?style=for-the-badge&logo=git&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-49204D?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/VS%20Code-743C70?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Visual%20Studio-281333?style=for-the-badge&logo=visualstudio&logoColor=F08BC5" />
+<img src="https://img.shields.io/badge/Android%20Studio-49204D?style=for-the-badge&logo=androidstudio&logoColor=FFFFFF" />
+</p>
+
+---
+
+## ✦ مجالات اهتمامي
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### الذكاء الاصطناعي
+استكشاف تطبيقات الذكاء الاصطناعي والتعلم الآلي، وبناء حلول ذكية قادرة على تحليل البيانات والتعرف على الأشياء.
+
+</td>
+<td width="50%" valign="top">
+
+### تطوير التطبيقات
+تصميم وتطوير تطبيقات الهاتف باستخدام Flutter، مع الاهتمام بتجربة المستخدم وتنظيم الواجهات.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### تطوير الويب
+بناء صفحات ومواقع تفاعلية باستخدام HTML وCSS وJavaScript.
+
+</td>
+<td width="50%" valign="top">
+
+### قواعد البيانات
+تصميم قواعد البيانات، وتنظيم المعلومات، وربطها بالتطبيقات والأنظمة البرمجية.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ المشاريع والتجارب العملية
+
+أحب أن يكون التعلم مرتبطاً بالتطبيق، لذلك أعمل على تحويل المفاهيم التي أدرسها إلى مشاريع عملية.
+
+### 01 — AINI | المساعد البصري الذكي
+
+مشروع في مجال الذكاء الاصطناعي والرؤية الحاسوبية، يهدف إلى مساعدة المستخدم على فهم الأشياء المحيطة به من خلال الكاميرا أو الصور.
+
+- اكتشاف الأشياء والتعرف عليها.
+- التعرف على فئات من العملة اليمنية.
+- تحليل النصوص من الصور.
+- استخدام نماذج YOLO.
+- تجربة إضافة المخرجات الصوتية باللغة العربية.
+
+### 02 — Mawidi | موعدي
+
+تطبيق لإدارة الحجوزات وتنظيم المواعيد، مع التركيز على تجربة المستخدم وإدارة حسابات العملاء ومقدمي الخدمات.
+
+- تطوير واجهات باستخدام Flutter.
+- تنظيم صفحات تسجيل الدخول وإنشاء الحساب.
+- تصميم تجربة حجز المواعيد.
+- الاهتمام بتقسيم الصلاحيات وأنواع المستخدمين.
+
+### 03 — Device Maintenance Management System
+
+نظام لإدارة صيانة الأجهزة باستخدام C# وWindows Forms وقاعدة بيانات SQL Server.
+
+- إدارة بيانات الأجهزة.
+- تنظيم عمليات الصيانة.
+- ربط الواجهات بقاعدة البيانات.
+- تطبيق مفاهيم قواعد البيانات والبرمجة.
+
+### 04 — Web & Interactive Projects
+
+تجارب في تصميم وتطوير مواقع وتطبيقات ويب تفاعلية.
+
+- تصميم الواجهات.
+- استخدام HTML وCSS وJavaScript.
+- بناء عناصر تفاعلية.
+- توظيف مفاهيم الوسائط المتعددة.
+
+---
+
+## ✦ أدوات أستخدمها في رحلتي
+
+| الأداة | الاستخدام |
+|---|---|
+| Visual Studio Code | كتابة وتطوير الأكواد |
+| Visual Studio | تطوير تطبيقات C# |
+| Android Studio | تطوير وتجربة تطبيقات Flutter |
+| Git & GitHub | إدارة المشاريع وحفظ الأكواد |
+| SQL Server | إدارة قواعد البيانات |
+| Roboflow | تجهيز مجموعات بيانات الرؤية الحاسوبية |
+| PowerShell | تنفيذ الأوامر وإدارة بيئة العمل |
+
+---
+
+## ✦ كيف أتعلم وأعمل؟
+
+أؤمن أن تطوير المهارات يحتاج إلى ممارسة مستمرة، لذلك أعتمد على خطوات واضحة:
+
+1. فهم الفكرة والمشكلة قبل البدء بالبرمجة.
+2. تقسيم المشروع إلى أجزاء صغيرة ومنظمة.
+3. تجربة الأدوات والتقنيات المناسبة.
+4. اختبار النتائج واكتشاف الأخطاء وإصلاحها.
+5. تحسين التصميم وتجربة المستخدم.
+6. توثيق العمل ومشاركة المشاريع.
+
+---
+
+## ✦ أهدافي المستقبلية
+
+- التعمق في الذكاء الاصطناعي والتعلم الآلي.
+- تطوير مهاراتي في هندسة البرمجيات.
+- بناء تطبيقات عملية ذات قيمة حقيقية.
+- تطوير خبرتي في تطوير الويب وتطبيقات الهاتف.
+- المشاركة في مشاريع تقنية وتعاونات برمجية.
+- بناء معرض أعمال يعكس تطوري ومهاراتي.
+
+---
+
+## ✦ إحصائياتي على GitHub
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=80&text=LEARN%20%7C%20EXPLORE%20%7C%20DEVELOP&fontSize=23&fontColor=FFFFFF" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=mary11332005&show_icons=true&hide_border=true&bg_color=170D20&title_color=F08BC5&icon_color=E98BC4&text_color=F5E6F1&ring_color=C45A9A" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mary11332005&layout=compact&hide_border=true&bg_color=170D20&title_color=F08BC5&text_color=F5E6F1" width="49%" />
 
-</div>
-
-My academic journey in Information Technology allows me to explore different areas of computing, understand how systems are developed, and connect theoretical concepts with practical applications.
-
-| Academic Area | What I Explore |
-|:---|:---|
-| Programming Fundamentals | Logic, algorithms, problem-solving |
-| Software Development | Application structure and implementation |
-| Database Systems | Data modeling, SQL and database management |
-| Web Technologies | HTML, CSS and JavaScript |
-| Mobile Development | Flutter and Dart |
-| Artificial Intelligence | Machine learning and object detection |
-| Cloud Computing | Cloud architecture and service models |
-| Multimedia Technologies | Digital media and interactive applications |
-| Research Methods | Academic research and technical documentation |
-
----
-
-## 03 | MY TECHNOLOGY UNIVERSE
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=80&text=TECHNOLOGIES%20I%20WORK%20WITH&fontSize=23&fontColor=FFFFFF" width="100%"/>
-
-</div>
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,cs,dart,js&theme=dark" />
-
-| Technology | Area |
-|:---|:---|
-| Python | Programming, automation and AI exploration |
-| C# | Object-oriented and desktop application development |
-| Dart | Mobile application development |
-| JavaScript | Web interactivity and programming logic |
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-- HTML – Web page structure.
-- CSS – Styling and responsive layouts.
-- JavaScript – Interactive functionality and dynamic behavior.
-
-### Mobile Development
-
-<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
-
-- Flutter – Cross-platform application development.
-- Dart – Application logic and interface development.
-- UI implementation and screen navigation.
-- Forms, user interactions and application structure.
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" />
-
-- Python-based machine learning.
-- Object detection concepts.
-- YOLO model experimentation.
-- Dataset preparation and model training.
-- Image analysis and computer vision.
-
-### Database Technologies
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-- SQL fundamentals.
-- Database design concepts.
-- Data retrieval and manipulation.
-- SQL Server and relational databases.
-
----
-
-## 04 | TOOLS & DEVELOPMENT ENVIRONMENT
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,windows&theme=dark"/>
-
-</div>
-
-| Tool | Purpose |
-|:---|:---|
-| Git | Version control |
-| GitHub | Code hosting and project collaboration |
-| Visual Studio Code | Code editing and development |
-| Visual Studio | Software development |
-| Android Studio | Android and Flutter development |
-| SQL Server Management Studio | Database management |
-| Roboflow | Dataset preparation and computer vision workflows |
-| PowerShell | Command-line operations |
-
----
-
-## 05 | MY AREAS OF INTEREST
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-704878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-86558F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/COMPUTER%20VISION-9B6A9E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-BB78A6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MOBILE%20APPLICATIONS-D98FBA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DATABASE%20SYSTEMS-E9A8C8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/UI%20%2F%20UX%20DESIGN-704878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CLOUD%20COMPUTING-86558F?style=for-the-badge"/>
-
-</div>
-
-### What makes these fields interesting to me?
-
-**Artificial Intelligence**
-
-Understanding how intelligent systems analyze information, recognize patterns, and support real-world applications.
-
-**Software Engineering**
-
-Learning how to plan, design, develop, test, and maintain reliable software.
-
-**Application Development**
-
-Creating useful applications with organized interfaces and meaningful functionality.
-
-**Computer Vision**
-
-Exploring how computers can interpret images and detect objects using machine learning models.
-
-**Database Systems**
-
-Understanding how information is structured, stored, retrieved, and managed efficiently.
-
-**Creative Technology**
-
-Combining technical skills with visual design to create better digital experiences.
-
----
-
-## 06 | WHAT I BUILD & EXPLORE
-
-I believe practical projects are an important part of becoming a better developer.
-
-My practical learning includes exploring and developing:
-
-| Project Category | Main Concepts |
-|:---|:---|
-| AI-Based Applications | Image analysis, object detection and model integration |
-| Mobile Applications | Flutter interfaces, navigation and application logic |
-| Web Applications | Responsive layouts, interactive elements and JavaScript |
-| Database Applications | SQL queries, data organization and CRUD operations |
-| Desktop Applications | C#, Windows Forms and database connectivity |
-| Multimedia Applications | Image, audio, video and interactive media processing |
-
-### My Development Approach
-
-1. Understand the problem.
-2. Analyze the requirements.
-3. Plan the application structure.
-4. Choose suitable technologies.
-5. Develop and implement features.
-6. Test functionality and handle errors.
-7. Improve the interface and user experience.
-
----
-
-## 07 | MY CURRENT LEARNING ROADMAP
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24152F,50:704878,100:D98FBA&height=75&text=CONTINUOUS%20LEARNING&fontSize=24&fontColor=FFFFFF" width="100%"/>
-
-</div>
-
-| Learning Direction | My Focus |
-|:---|:---|
-| Advanced Python | Writing cleaner and more organized code |
-| Machine Learning | Understanding models and training workflows |
-| Flutter | Developing complete mobile applications |
-| Web Development | Building responsive and interactive websites |
-| SQL | Improving database design and queries |
-| Software Engineering | Writing maintainable and structured applications |
-| Git & GitHub | Version control and project organization |
-| UI/UX | Improving usability and visual consistency |
-
----
-
-## 08 | MY TECHNICAL SKILLS
-
-<div align="center">
-
-| Skill | Focus |
-|:---|:---|
-| Programming Logic | Algorithms and problem-solving |
-| Frontend Development | Structure, styling and interactivity |
-| Application Development | Building functional applications |
-| Database Concepts | Data organization and SQL |
-| AI Exploration | Model training and computer vision |
-| Interface Design | Layouts and user experience |
-| Debugging | Identifying and solving technical issues |
-| Research | Learning, documentation and analysis |
+<img src="https://streak-stats.demolab.com?user=mary11332005&hide_border=true&background=170D20&ring=E98BC4&fire=F08BC5&currStreakLabel=F08BC5&sideLabels=E7A2D0&dates=E7C8DF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="90%" />
 
 </div>
 
 ---
 
-## 09 | GITHUB ANALYTICS
+## ✦ خارج عالم البرمجة
 
-<div align="center">
+أحب التعلم واكتساب المعرفة، وأهتم بالتفاصيل التي تجعل العمل أكثر تنظيماً وجمالاً.
 
-<img src="https://github-readme-stats.vercel.app/api?username=mary11332005&show_icons=true&hide_border=true&bg_color=24152F&title_color=E9A8C8&icon_color=D98FBA&text_color=FFFFFF&ring_color=D98FBA" width="95%"/>
+أستمتع بالأفكار الإبداعية، وتصميم الواجهات، واستكشاف طرق جديدة لتقديم المعلومات، والعمل ضمن بيئة تشجع على التطور والتعاون.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mary11332005&layout=compact&hide_border=true&bg_color=24152F&title_color=E9A8C8&text_color=FFFFFF" width="80%"/>
-
-<img src="https://streak-stats.demolab.com?user=mary11332005&hide_border=true&background=24152F&ring=D98FBA&fire=E9A8C8&currStreakLabel=E9A8C8&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="95%"/>
-
-</div>
-
----
-
-## 10 | MY CONTRIBUTION JOURNEY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mary11332005/mary11332005/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-## 11 | BEYOND THE CODE
-
-Technology is not only about writing code. It is also about understanding people, identifying needs, thinking creatively, and finding effective solutions.
-
-I value:
-
-- **Creativity:** Looking at problems from different perspectives.
-- **Curiosity:** Exploring new technologies and ideas.
-- **Consistency:** Improving through continuous practice.
-- **Problem Solving:** Breaking complex challenges into manageable steps.
-- **Organization:** Writing structured code and planning projects.
-- **Growth:** Learning from mistakes and using feedback to improve.
-
----
-
-## 12 | MY VISION
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=23&duration=2800&pause=900&color=E9A8C8&center=true&vCenter=true&width=750&lines=Create+Technology+That+Matters;Turn+Ideas+Into+Solutions;Build+With+Purpose;Keep+Learning+And+Growing" />
-
-### THINK CREATIVELY
-
-### BUILD INTELLIGENTLY
-
-### MAKE AN IMPACT
-
-</div>
+أؤمن أن الشخصية التقنية الناجحة تحتاج إلى التفكير المنطقي، والصبر، والإبداع، والقدرة على التعلم من الأخطاء.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:24152F,50:704878,100:D98FBA&height=3&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:170D20,50:49204D,100:C45A9A&height=3&section=footer" width="100%" />
 
-## THANK YOU FOR VISITING MY PROFILE
+### A MIND IN PROGRESS.
 
-*Every new skill is an opportunity. Every project is a new experience.*
+**كل فكرة بداية، وكل تجربة معرفة، وكل مشروع خطوة إلى الأمام.**
 
-**DISCOVER • LEARN • CREATE • INSPIRE**
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3500&pause=1000&color=E98BC4&center=true&vCenter=true&width=500&lines=Keep+Learning.;Keep+Creating.;Keep+Growing." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24152F,25:704878,55:9B6A9E,80:D98FBA,100:E9A8C8&height=130&section=footer" width="100%"/>
+[![GitHub](https://img.shields.io/badge/Explore%20My%20GitHub-170D20?style=for-the-badge&logo=github&logoColor=F08BC5)](https://github.com/mary11332005)
 
-**Made with ♡ by Mariam Abdullah Salah**
+<sub>Designed with purpose • Built with curiosity • MARIAM © 2027</sub>
 
 </div>
